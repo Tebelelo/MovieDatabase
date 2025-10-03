@@ -6,7 +6,6 @@ function Header() {
   return (
     <header className="header">
       <h1>🎬MovieDatabase</h1>
-
       <div className="search-container">
         <FaSearch className="search-icon" />
         <input type="search" placeholder="Search movie by title..." />

@@ -5,13 +5,14 @@ import GenreMenu from './components/GenreMenu.jsx'
 import MovieCard from './components/MovieCard.jsx'
 
 function App() {
-  const [count, setCount] = useState(0)
 
+  const [selectedGenre, setSelectedGenre] = useState("");
+  
   return (
     <div className='container'>
       <Header/>
-      <GenreMenu/>
-      <MovieCard/>
+      <GenreMenu setSelectedGenre={setSelectedGenre}/>
+      <MovieCard selectedGenre={selectedGenre} />
     </div>
   )
 }
