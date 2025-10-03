@@ -3,7 +3,7 @@ import "../styles/MovieCard.css";
 
 
 
-function Card({ imageUrl, title, year, genre }) {
+function Card({ imageUrl, title, year, genre}) {
   return (
     <div className="card">
       <img src={imageUrl} alt={title} />

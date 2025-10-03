@@ -7,12 +7,13 @@ import MovieCard from './components/MovieCard.jsx'
 function App() {
 
   const [selectedGenre, setSelectedGenre] = useState("");
+  const [searchInput, setSearchInput] = useState("")
   
   return (
     <div className='container'>
-      <Header/>
+      <Header setSearchInput={setSearchInput}/>
       <GenreMenu setSelectedGenre={setSelectedGenre}/>
-      <MovieCard selectedGenre={selectedGenre} />
+      <MovieCard selectedGenre={selectedGenre} searchInput={searchInput} />
     </div>
   )
 }
